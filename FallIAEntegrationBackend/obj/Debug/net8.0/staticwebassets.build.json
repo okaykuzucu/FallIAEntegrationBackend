@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "SCkL6MgZZEZ9p6owIjgwJ/iJQcig2dKSqSvNEZx9nY8=",
+  "Source": "FallIAEntegrationBackend",
+  "BasePath": "_content/FallIAEntegrationBackend",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

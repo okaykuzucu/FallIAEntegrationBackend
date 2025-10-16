@@ -1,0 +1,6 @@
+@FallIAEntegrationBackend_HostAddress = http://localhost:5058
+
+GET {{FallIAEntegrationBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

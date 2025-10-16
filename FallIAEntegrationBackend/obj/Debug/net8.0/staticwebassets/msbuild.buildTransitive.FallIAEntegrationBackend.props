@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\FallIAEntegrationBackend.props" />
+</Project>
